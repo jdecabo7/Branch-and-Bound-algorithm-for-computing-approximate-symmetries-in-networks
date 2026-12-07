@@ -1,5 +1,3 @@
-using DelimitedFiles
-
 include("compute_aut.jl")
 
 in_dir  = "Networks/brain/edges.csv"   # path to the edge list
