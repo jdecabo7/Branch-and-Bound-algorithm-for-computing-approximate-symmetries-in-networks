@@ -25,7 +25,7 @@ The algorithm supports **simple, directed, weighted, and directed weighted** net
 
 ```julia
 using Pkg
-Pkg.add(["CSV", "DataFrames", "Graphs", "Combinatorics"])
+Pkg.add(["CSV", "DataFrames", "Graphs"])
 ```
 
 ## Input format
