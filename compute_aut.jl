@@ -5,7 +5,7 @@ using DataFrames
 
 include("BranchBound.jl")
 
-function compute_aut(in_dir::String, out_dir::String, zero_idx::Bool, weighted::Bool, directed::Bool, eps_max::Float64, m::Int)
+function compute_aut(in_dir::String, out_dir::String, zero_idx::Bool, weighted::Bool, directed::Bool, eps_max::Float64, mis::Int)
     # Creamos el directorio si no existe.
     mkpath(out_dir)
 
