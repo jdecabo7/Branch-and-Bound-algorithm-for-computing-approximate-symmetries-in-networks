@@ -2,7 +2,7 @@
 
 This repository contains a Julia implementation of a branch and bound algorithm that computes the **ε-automorphism curve** |Aut_ε(G)| and the **ε-orbits** of a network G up to a maximum tolerance ε_max.
 
-The energy of a permutation π of the vertex set is
+The energy of a permutation π is
 
 $$\alpha(\pi)=\frac{1}{n(n-1)}\sum_{i,j}\left(A_{ij}-A_{\pi(i)\pi(j)}\right)^2 ,$$
 
