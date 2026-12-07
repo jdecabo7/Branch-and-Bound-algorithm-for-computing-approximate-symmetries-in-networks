@@ -1,11 +1,5 @@
-using Combinatorics
 using Graphs
-using Random
-using Statistics
-using DelimitedFiles
-using CSV
-using DataFrames
-using Base.Threads
+
 
 #=
     Este código implementa un algoritmo para calcular la distribución de energías hasta un máximo epsilon. Sabiendo qué permutaciones caen en cada uno de los posibles bins hasta esa cota, podemos obtener la curva de eps-aut y
